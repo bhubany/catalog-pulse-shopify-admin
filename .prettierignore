@@ -5,3 +5,7 @@ node_modules
 prisma
 public
 .shopify
+build
+dist
+coverage
+.env
